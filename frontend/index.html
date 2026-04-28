@@ -54,6 +54,33 @@
           </article>
         </div>
 
+        <section id="hospital-panel" class="hospital-panel" hidden>
+          <div>
+            <p class="eyebrow">Nearby Care</p>
+            <h2>Need help getting to a hospital?</h2>
+            <p id="hospital-note" class="hospital-note">
+              We can use your current location to load a nearby hospital and an open navigation link.
+            </p>
+            <div id="hospital-details" class="hospital-details" hidden>
+              <p class="hospital-name" id="hospital-name"></p>
+              <p class="hospital-meta" id="hospital-meta"></p>
+            </div>
+          </div>
+          <div class="hospital-actions">
+            <button type="button" id="hospital-button" class="secondary-button">
+              Find Nearest Hospital
+            </button>
+            <a
+              id="hospital-link"
+              class="ghost-button hospital-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >Navigate in OpenStreetMap</a>
+          </div>
+        </section>
+
         <p id="disclaimer" class="disclaimer"></p>
       </section>
     </main>

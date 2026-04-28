@@ -127,6 +127,35 @@ button:disabled {
   transform: none;
 }
 
+.secondary-button,
+.ghost-button,
+.hospital-link {
+  color: white;
+}
+
+.secondary-button {
+  background: linear-gradient(135deg, #b42318, #8f1d13);
+}
+
+.ghost-button,
+.hospital-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--ink);
+  background: rgba(25, 50, 60, 0.08);
+  border: 1px solid rgba(25, 50, 60, 0.12);
+  border-radius: 999px;
+  padding: 14px 20px;
+  font-weight: 700;
+}
+
+.ghost-button:hover,
+.hospital-link:hover {
+  box-shadow: none;
+}
+
 .result-card {
   margin-top: 24px;
   padding: 28px 32px;
@@ -205,6 +234,52 @@ button:disabled {
   background: rgba(255, 255, 255, 0.78);
 }
 
+.hospital-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid rgba(180, 35, 24, 0.16);
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(180, 35, 24, 0.08), rgba(255, 255, 255, 0.82));
+}
+
+.hospital-note {
+  margin: 10px 0 0;
+  max-width: 60ch;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.hospital-details {
+  margin-top: 14px;
+}
+
+.hospital-name,
+.hospital-meta {
+  margin: 0;
+}
+
+.hospital-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.hospital-meta {
+  margin-top: 6px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.hospital-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
 .result-grid p,
 .disclaimer {
   margin: 10px 0 0;
@@ -229,6 +304,15 @@ button:disabled {
   }
 
   .result-status {
+    justify-content: flex-start;
+  }
+
+  .hospital-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hospital-actions {
     justify-content: flex-start;
   }
 

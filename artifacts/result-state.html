@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareSignal Result Snapshot</title>
+    <link rel="stylesheet" href="file:///C:/Users/admin/Desktop/GSCproject/frontend/styles.css" />
+    <style>
+      #result-card { display: block !important; }
+      #hospital-panel, #hospital-details, #hospital-link { display: block !important; }
+      #hospital-link { width: fit-content; }
+      body { padding: 20px; }
+    </style>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="result-card" id="result-card">
+        <div class="result-header">
+          <div class="result-heading">
+            <p class="eyebrow">Triage Result</p>
+            <p id="source-note" class="source-note">Primary AI response generated through Gemini, with guardrails ready if the AI output is unavailable or unsafe.</p>
+          </div>
+          <div class="result-status">
+            <span id="source-badge" class="source-badge source-gemini">Gemini API</span>
+            <span id="risk-badge" class="risk-badge risk-high">High</span>
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <article>
+            <h2>Possible Cause</h2>
+            <p id="possible-cause">These symptoms may indicate a serious cardiac or respiratory issue that needs urgent medical assessment.</p>
+          </article>
+          <article>
+            <h2>Recommended Action</h2>
+            <p id="recommended-action">Seek emergency care immediately or call local emergency services now. If possible, travel to the nearest hospital with support from another person.</p>
+          </article>
+        </div>
+
+        <section id="hospital-panel" class="hospital-panel">
+          <div>
+            <p class="eyebrow">Nearby Care</p>
+            <h2>Need help getting to a hospital?</h2>
+            <p id="hospital-note" class="hospital-note">The app can use location access to load the nearest hospital and an OpenStreetMap navigation link.</p>
+            <div id="hospital-details" class="hospital-details">
+              <p class="hospital-name" id="hospital-name">Nearby hospital</p>
+              <p class="hospital-meta" id="hospital-meta">1.8 km away | Address loaded from OpenStreetMap data</p>
+            </div>
+          </div>
+          <div class="hospital-actions">
+            <button type="button" class="secondary-button">Find Nearest Hospital</button>
+            <a class="ghost-button hospital-link" href="#">Navigate in OpenStreetMap</a>
+          </div>
+        </section>
+
+        <p id="disclaimer" class="disclaimer">This is not a medical diagnosis. Please consult a professional.</p>
+      </section>
+    </main>
+  </body>
+</html>

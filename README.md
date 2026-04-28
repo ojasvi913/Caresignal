@@ -76,6 +76,8 @@ GEMINI_API_KEY=your_actual_gemini_api_key
 
 The backend reads this in [backend/server.js](/C:/Users/admin/Desktop/GSCproject/backend/server.js).
 
+The nearest-hospital feature uses OpenStreetMap data and does not require a separate maps API key.
+
 ## Run Locally
 
 Start the app:

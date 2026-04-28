@@ -6,6 +6,7 @@ const dotenv = require("dotenv");
 dotenv.config();
 
 const triageRouter = require("./routes/triage");
+const hospitalRouter = require("./routes/hospital");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -23,6 +24,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.use("/api/triage", triageRouter);
+app.use("/api/hospitals", hospitalRouter);
 
 app.get("*", (_req, res) => {
   res.sendFile(path.join(frontendPath, "index.html"));
